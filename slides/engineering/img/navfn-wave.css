@@ -1,0 +1,38 @@
+/* The deck's look for the NavFn widget (navfn-wave.js): the deck's colours — blue the potential, orange this cycle, green
+   the path — the theme's DM Sans, text at 12 px and up. Linked from the slide that mounts the widget; every rule stays
+   under `section .nfw`, so nothing leaks into the theme (a top-level rule would drop Marp to its default theme). */
+
+section .nfw { font-family: 'DM Sans', system-ui, sans-serif; color: #222222; line-height: 1.25; }
+section .nfw-main { display: grid; grid-template-columns: 564px 1fr; gap: 16px; align-items: start; }
+section .nfw-map canvas { display: block; border: 1px solid #e4e4e4; }
+section .nfw-panel { min-width: 0; font-size: 14px; }
+section .nfw-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+section .nfw .chip { font: 14px 'DM Sans', system-ui, sans-serif; color: #222222; background: transparent; border: 1px solid #c2c2c2; border-radius: 999px; padding: 3px 11px; cursor: pointer; }
+section .nfw .chip.on { background: #1f77b4; border-color: #1f77b4; color: #ffffff; }
+section .nfw-count { margin-top: 10px; font-size: 16px; color: #555555; }
+section .nfw-count b { font-size: 34px; font-weight: 700; color: #1f77b4; font-variant-numeric: tabular-nums; margin-right: 4px; }
+section .nfw-sub { font-size: 15px; color: #555555; font-variant-numeric: tabular-nums; margin-top: 2px; }
+section .nfw-result { font-size: 14px; color: #222222; margin-top: 8px; min-height: 54px; }
+section .nfw-legend { font-size: 13px; line-height: 1.45; color: #555555; border-left: 2px solid #e4e4e4; padding-left: 10px; margin-top: 6px; }
+section .nfw-legend .sw { display: inline-block; width: 12px; height: 12px; margin-right: 4px; vertical-align: -1px; border: 1px solid #c8c8c8; }
+section .nfw-legend .ln { display: inline-block; width: 22px; height: 0; border-top: 4px solid #2ca02c; margin-right: 5px; vertical-align: 3px; }
+section .nfw-legend .ln.d { border-top: 2px dashed #222222; }
+section .nfw-legend .note { margin-top: 4px; }
+section .nfw-legend .bar { margin-bottom: 2px; }
+section .nfw-legend .grad { display: block; height: 12px; margin: 3px 0 1px; border: 1px solid #c8c8c8; font-style: normal; }
+section .nfw-legend .ticks { display: flex; justify-content: space-between; font-variant-numeric: tabular-nums; }
+section .nfw-legend .ticks b { font-weight: 600; color: #222222; }
+section .nfw-legend code { font-size: 12px; }
+section .nfw-front { font-size: 14px; color: #b85a07; font-variant-numeric: tabular-nums; margin-top: 4px; }
+section .nfw-hover { font-size: 13px; color: #555555; margin-top: 4px; min-height: 18px; font-variant-numeric: tabular-nums; }
+section .nfw-ctrl { display: grid; grid-template-columns: auto auto auto 1fr 84px; gap: 10px; align-items: center; margin-top: 8px; width: 564px; }
+section .nfw-ctrl output { font-variant-numeric: tabular-nums; text-align: right; font-weight: 600; font-size: 15px; }
+section .nfw .nfw-play { font: 600 14px 'DM Sans', system-ui, sans-serif; color: #ffffff; background: #1f77b4; border: 0; border-radius: 999px; padding: 5px 14px; cursor: pointer; }
+section .nfw-ctrl input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 22px; margin: 0; background: transparent; cursor: pointer; }
+section .nfw-ctrl input[type="range"]::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(to right, #1f77b4 calc(9px + (100% - 18px) * var(--f, 0.5)), #dddddd 0); }
+section .nfw-ctrl input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 18px; height: 18px; margin-top: -6px; border-radius: 50%; background: #1f77b4; border: 2px solid #ffffff; box-shadow: 0 0 0 1px #1f77b4; }
+section .nfw-ctrl input[type="range"]::-moz-range-track { height: 6px; border-radius: 3px; background: #dddddd; }
+section .nfw-ctrl input[type="range"]::-moz-range-progress { height: 6px; border-radius: 3px; background: #1f77b4; }
+section .nfw-ctrl input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: #1f77b4; border: 2px solid #ffffff; box-shadow: 0 0 0 1px #1f77b4; }
+section .nfw-ctrl input[type="range"]:focus { outline: none; }
+section .nfw-ctrl input[type="range"]:focus-visible { outline: 2px solid #1f77b4; outline-offset: 3px; }

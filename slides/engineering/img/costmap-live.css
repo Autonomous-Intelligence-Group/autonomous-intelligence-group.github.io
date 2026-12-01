@@ -1,0 +1,33 @@
+/* The deck's look for the costmap widget (costmap-live.js): the deck's colours — black the map, red the scan, purple
+   the inflation margin, orange the person — the theme's DM Sans, text at 12 px and up; the layers in a column, the
+   inflation layer's block, holding its two sliders, marked purple. Every rule stays under
+   `section .cml`, so nothing leaks into the theme (a top-level rule would drop Marp to its default theme). */
+
+section .cml { font-family: 'DM Sans', system-ui, sans-serif; color: #222222; line-height: 1.25; }
+section .cml-main { display: grid; grid-template-columns: 564px 1fr; gap: 16px; align-items: start; }
+section .cml-main canvas { display: block; border: 1px solid #e4e4e4; cursor: crosshair; }
+section .cml-panel { min-width: 0; font-size: 14px; }
+section .cml-layer { border-left: 3px solid #d8d8d8; padding: 3px 0 5px 10px; margin-bottom: 8px; }
+section .cml-layer.cml-infl { border-left-color: #7b3fa0; }
+section .cml-layer .cml-none { font-size: 13px; color: #777777; margin-top: 3px; }
+section .cml-layer.cml-infl > .chip:first-child { margin-bottom: 2px; }
+section .cml .chip { font: 14px 'DM Sans', system-ui, sans-serif; color: #222222; background: transparent; border: 1px solid #c2c2c2; border-radius: 999px; padding: 3px 11px; cursor: pointer; }
+section .cml .chip.on { background: #7b3fa0; border-color: #7b3fa0; color: #ffffff; }
+section .cml-slider { display: grid; grid-template-columns: 1fr 64px; column-gap: 10px; align-items: center; margin: 4px 0 6px; }
+section .cml-name { grid-column: 1 / 3; font-size: 14px; color: #555555; }
+section .cml-slider output { font-variant-numeric: tabular-nums; text-align: right; font-weight: 600; font-size: 15px; }
+section .cml-slider input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 22px; margin: 0; background: transparent; cursor: pointer; }
+section .cml-slider input[type="range"]::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(to right, #7b3fa0 calc(9px + (100% - 18px) * var(--f, 0.5)), #dddddd 0); }
+section .cml-slider input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 18px; height: 18px; margin-top: -6px; border-radius: 50%; background: #7b3fa0; border: 2px solid #ffffff; box-shadow: 0 0 0 1px #7b3fa0; }
+section .cml-slider input[type="range"]::-moz-range-track { height: 6px; border-radius: 3px; background: #dddddd; }
+section .cml-slider input[type="range"]::-moz-range-progress { height: 6px; border-radius: 3px; background: #7b3fa0; }
+section .cml-slider input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: #7b3fa0; border: 2px solid #ffffff; box-shadow: 0 0 0 1px #7b3fa0; }
+section .cml-slider input[type="range"]:focus { outline: none; }
+section .cml-slider input[type="range"]:focus-visible { outline: 2px solid #7b3fa0; outline-offset: 3px; }
+section .cml-cell { margin: 10px 0 6px; font-size: 16px; color: #555555; font-variant-numeric: tabular-nums; min-height: 22px; }
+section .cml-cell b { color: #7b3fa0; font-size: 20px; }
+section .cml-legend { font-size: 13px; line-height: 1.45; color: #555555; border-left: 2px solid #e4e4e4; padding-left: 10px; }
+section .cml-legend .sw { display: inline-block; width: 12px; height: 12px; margin-right: 4px; vertical-align: -1px; border: 1px solid #c8c8c8; }
+section .cml-legend .dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; background: #e8710a; border: 1px solid #222; margin-right: 4px; vertical-align: -1px; }
+section .cml-legend .rb { display: inline-block; margin-right: 4px; vertical-align: -2px; }
+section .cml-legend .note { margin-top: 4px; }

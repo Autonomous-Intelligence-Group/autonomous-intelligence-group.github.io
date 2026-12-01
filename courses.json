@@ -69,6 +69,12 @@
         "title": "Simultaneous Localization and Mapping (II)",
         "pdf": "lecture-09-slam.pdf",
         "topics": "EKF-SLAM · Pose graph · Loop closure · slam_toolbox · Lab 3"
+      },
+      {
+        "num": 10,
+        "title": "Navigation and Path Planning",
+        "pdf": "lecture-10-map-to-motion.pdf",
+        "topics": "Nav2 · Costmap · Path planning: Dijkstra, A* · Path following · Behaviour tree · Mapping while driving"
       }
     ],
     "videos": {
@@ -81,7 +87,8 @@
       "6": "https://www.youtube.com/watch?v=ykK8Mai8lPY&list=PLBeDJyZEjxEo&index=7",
       "7": "https://www.youtube.com/watch?v=XDL1-QdY8sc&list=PLBeDJyZEjxEo&index=8",
       "8": "https://www.youtube.com/watch?v=vHcellQxVuU&list=PLBeDJyZEjxEo&index=9",
-      "9": "https://www.youtube.com/watch?v=9bQjXGUG0X4&list=PLBeDJyZEjxEo&index=10"
+      "9": "https://www.youtube.com/watch?v=9bQjXGUG0X4&list=PLBeDJyZEjxEo&index=10",
+      "10": "https://www.youtube.com/watch?v=ZTKljoAgscs&list=PLBeDJyZEjxEo&index=11"
     }
   },
   {

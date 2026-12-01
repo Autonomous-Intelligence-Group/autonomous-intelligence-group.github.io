@@ -1,0 +1,38 @@
+/* The deck's look for the mapping widget (slam-drive.js): the calm costmap — unknown grey, inflated pale lilac — with
+   the plan green, the scan red; orange a new way, purple a new /map; the theme's DM Sans, text at 12 px and up. Linked
+   from the slide that mounts the widget; every rule stays under `section .sdw`, so nothing leaks into the theme (a
+   top-level rule would drop Marp to its default theme). */
+
+section .sdw { font-family: 'DM Sans', system-ui, sans-serif; color: #222222; line-height: 1.25; }
+section .sdw-main { display: grid; grid-template-columns: 548px 1fr; gap: 16px; align-items: start; }
+section .sdw-main canvas { display: block; border: 1px solid #e4e4e4; }
+section .sdw-panel { min-width: 0; font-size: 14px; }
+section .sdw-count { font-size: 15px; color: #555555; }
+section .sdw-count b { display: block; font-size: 34px; font-weight: 700; color: #222222; font-variant-numeric: tabular-nums; }
+section .sdw-sub { font-size: 15px; color: #555555; font-variant-numeric: tabular-nums; margin-top: 4px; }
+section .sdw-events { font-size: 14px; font-weight: 600; min-height: 20px; margin-top: 6px; }
+section .sdw-strip { display: flex; gap: 2px; margin: 10px 0 8px; }
+section .sdw-strip span { position: relative; flex: 1; height: 16px; background: #d4d4d4; border-radius: 2px; cursor: pointer; }
+section .sdw-strip span.way { background: #e8710a; }
+section .sdw-strip span.on { outline: 2px solid #222222; outline-offset: 1px; }
+section .sdw-strip span i { position: absolute; left: 50%; top: -9px; width: 6px; height: 6px; margin-left: -3px; border-radius: 50%; background: #7b3fa0; }
+section .sdw-legend { font-size: 13px; line-height: 1.5; color: #555555; border-left: 2px solid #e4e4e4; padding-left: 10px; }
+section .sdw-legend .sw { display: inline-block; width: 12px; height: 12px; margin-right: 4px; vertical-align: -1px; border: 1px solid #c8c8c8; }
+section .sdw-legend .ln { display: inline-block; width: 22px; height: 0; border-top: 4px solid #2ca02c; margin-right: 5px; vertical-align: 3px; }
+section .sdw-legend .ln.d { border-top: 2px dashed rgba(44, 160, 44, 0.7); }
+section .sdw-legend .ln.t { border-top: 2px solid #555555; }
+section .sdw-legend .dot { display: inline-block; width: 5px; height: 5px; background: #d62728; margin: 0 5px 2px 2px; }
+section .sdw-legend .pd { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #7b3fa0; margin-right: 4px; }
+section .sdw-legend .note { margin-top: 4px; }
+section .sdw-ctrl { display: grid; grid-template-columns: auto auto auto 1fr 96px; gap: 10px; align-items: center; margin-top: 8px; width: 548px; }
+section .sdw-ctrl output { font-variant-numeric: tabular-nums; text-align: right; font-weight: 600; font-size: 15px; }
+section .sdw .chip { font: 14px 'DM Sans', system-ui, sans-serif; color: #222222; background: transparent; border: 1px solid #c2c2c2; border-radius: 999px; padding: 3px 11px; cursor: pointer; }
+section .sdw .sdw-play { font: 600 14px 'DM Sans', system-ui, sans-serif; color: #ffffff; background: #2ca02c; border: 0; border-radius: 999px; padding: 5px 14px; cursor: pointer; }
+section .sdw-ctrl input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 22px; margin: 0; background: transparent; cursor: pointer; }
+section .sdw-ctrl input[type="range"]::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(to right, #2ca02c calc(9px + (100% - 18px) * var(--f, 0.5)), #dddddd 0); }
+section .sdw-ctrl input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 18px; height: 18px; margin-top: -6px; border-radius: 50%; background: #2ca02c; border: 2px solid #ffffff; box-shadow: 0 0 0 1px #2ca02c; }
+section .sdw-ctrl input[type="range"]::-moz-range-track { height: 6px; border-radius: 3px; background: #dddddd; }
+section .sdw-ctrl input[type="range"]::-moz-range-progress { height: 6px; border-radius: 3px; background: #2ca02c; }
+section .sdw-ctrl input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: #2ca02c; border: 2px solid #ffffff; box-shadow: 0 0 0 1px #2ca02c; }
+section .sdw-ctrl input[type="range"]:focus { outline: none; }
+section .sdw-ctrl input[type="range"]:focus-visible { outline: 2px solid #2ca02c; outline-offset: 3px; }
