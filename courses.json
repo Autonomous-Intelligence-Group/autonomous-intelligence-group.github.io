@@ -206,6 +206,20 @@
         "sub": "Module IV",
         "pdf": "ias-lec15-optimal-control-slides.pdf",
         "topics": "The optimal control problem · Plans vs. policies · Admissible controls and existence · The Bellman recursion and verification · The curse of dimensionality"
+      },
+      {
+        "num": 16,
+        "title": "Optimal Control (II): The Hamilton–Jacobi–Bellman Equation",
+        "sub": "Module IV",
+        "pdf": "ias-lec16-optimal-control-2-slides.pdf",
+        "topics": "The value function in continuous time · Dynamic programming over a short step · The Hamilton–Jacobi–Bellman equation · Verification · Non-smooth value functions and viscosity solutions · Solving HJB by hand"
+      },
+      {
+        "num": 17,
+        "title": "Optimal Control (III): The Calculus of Variations",
+        "sub": "Module IV",
+        "pdf": "ias-lec17-optimal-control-3-slides.pdf",
+        "topics": "Functionals, weak and strong minima · Virtual displacements, d'Alembert and Hamilton's principle · The first variation and the fundamental lemma · The Euler–Lagrange equation and convexity · Worked examples · Natural boundary conditions and the other end conditions"
       }
     ],
     "videos": {
@@ -223,7 +237,9 @@
       "12": "https://www.youtube.com/watch?v=sJjipWJW9sE&list=PLCwTF9SaVAuc&index=12",
       "13": "https://www.youtube.com/watch?v=M8qu-c3M5gs&list=PLCwTF9SaVAuc&index=13",
       "14": "https://www.youtube.com/watch?v=x3jaw8IURes&list=PLCwTF9SaVAuc&index=14",
-      "15": "https://www.youtube.com/watch?v=FO2lmMqT93w&list=PLCwTF9SaVAuc&index=15"
+      "15": "https://www.youtube.com/watch?v=FO2lmMqT93w&list=PLCwTF9SaVAuc&index=15",
+      "16": "https://www.youtube.com/watch?v=oNb_wIRmWN8&list=PLCwTF9SaVAuc&index=16",
+      "17": "https://www.youtube.com/watch?v=A990WXSdOh4&list=PLCwTF9SaVAuc&index=17"
     }
   }
 ]
